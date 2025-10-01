@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.floating-books {
+  pointer-events: none;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px; /* spacing */
+}
+
+@media (max-width: 1050px) {
+  .floating-books {
+    display: flex !important; /* ensure it's visible */
+    bottom: 10px !important; /* maybe adjust position */
+    right: 10px !important;
+  }
+}
